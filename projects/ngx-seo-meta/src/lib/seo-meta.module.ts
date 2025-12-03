@@ -5,7 +5,7 @@ import {
   provideEnvironmentInitializer
 } from '@angular/core';
 import { SEO_META_CONFIG, SeoMetaConfig } from './seo-meta.config';
-import { SeoMetaService } from './seo-meta.service';
+import { SeoMetaService } from './services/seo-meta.service';
 
 @NgModule({})
 export class SeoMetaModule {

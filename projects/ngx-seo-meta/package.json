@@ -1,6 +1,6 @@
 {
   "name": "@omnidyon/ngx-seo-meta",
-  "version": "0.0.6",
+  "version": "1.0.0",
   "description": "Lightweight SEO meta management for Angular (standalone & router-aware).",
   "author": "Slavko Mihajlovic",
   "license": "MIT",
@@ -16,9 +16,9 @@
     "router"
   ],
   "peerDependencies": {
-    "@angular/core": ">=17.0.0",
-    "@angular/common": ">=17.0.0",
-    "@angular/router": ">=17.0.0",
-    "@angular/platform-browser": ">=17.0.0"
+    "@angular/core": ">=19.0.0",
+    "@angular/common": ">=19.0.0",
+    "@angular/router": ">=19.0.0",
+    "@angular/platform-browser": ">=19.0.0"
   }
 }

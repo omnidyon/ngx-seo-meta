@@ -5,10 +5,11 @@
 ![types](https://img.shields.io/npm/types/@omnidyon/ngx-seo-meta)
 ![angular compatibility](https://img.shields.io/badge/angular-standalone%20%7C%20modules-green)
 
+<p align="center">
+  <img src="./imgs/ngx-seo-meta.svg" alt="ngx-seo-meta" width="400px" height="400px"/>
+</p>
 
-# NgxSeoMeta
-
-@omnidyon/seo-meta is a lightweight SEO meta‐tag manager for Angular applications.
+**@omnidyon/ngx-seo-meta** is a lightweight SEO meta‐tag manager for Angular applications.
 It supports both standalone Angular and traditional NgModule setups, and automatically updates 
 `<title>`,`<meta name="description">`, and OpenGraph tags whenever navigation occurs.
 
