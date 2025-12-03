@@ -1,6 +1,6 @@
 {
   "name": "@omnidyon/ngx-seo-meta",
-  "version": "0.0.1",
+  "version": "0.0.3",
   "description": "Lightweight SEO meta management for Angular (standalone & router-aware).",
   "author": "Slavko Mihajlovic",
   "license": "MIT",
