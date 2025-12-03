@@ -1,7 +1,6 @@
 ![npm version](https://img.shields.io/npm/v/@omnidyon/ngx-seo-meta)
 ![npm downloads](https://img.shields.io/npm/dm/@omnidyon/ngx-seo-meta)
-![license](https://img.shields.io/github/license/omnidyon/ngx-seo-meta)
-![build](https://img.shields.io/github/actions/workflow/status/omnidyon/ngx-seo-meta/release.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 ![types](https://img.shields.io/npm/types/@omnidyon/ngx-seo-meta)
 ![angular compatibility](https://img.shields.io/badge/angular-standalone%20%7C%20modules-green)
 

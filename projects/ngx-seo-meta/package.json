@@ -1,12 +1,12 @@
 {
   "name": "@omnidyon/ngx-seo-meta",
-  "version": "0.0.3",
+  "version": "0.0.6",
   "description": "Lightweight SEO meta management for Angular (standalone & router-aware).",
   "author": "Slavko Mihajlovic",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/<your-username>/<your-repo>.git"
+    "url": "https://github.com/omnidyon/ngx-seo-meta.git"
   },
   "keywords": [
     "angular",
@@ -20,8 +20,5 @@
     "@angular/common": ">=17.0.0",
     "@angular/router": ">=17.0.0",
     "@angular/platform-browser": ">=17.0.0"
-  },
-  "dependencies": {
-    "tslib": "^2.3.0"
   }
 }
